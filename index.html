@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Abhay Nautiyal (0xA13H4Y) — AI & Robotics Engineer & Research Associate at BEL CRL (Ministry of Defence), building Generative AI, LLMs, RAG, and autonomous Robotics software using ROS2, Nav2, SLAM, IMU, GPS, LiDAR, Python, C, and C++.">
+    <title>Abhay Nautiyal — AI & Robotics Engineer</title>
+
+    <!-- Favicon -->
+    <link id="favicon" rel="shortcut icon" href="./src/assets/images/logo.png" type="image/png">
+
+    <!-- Google Fonts: Outfit + Inter + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./src/style.css">
+</head>
+
+<body>
+    <!-- Top Scroll Progress -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Preloader -->
+    <div class="loader-container" id="loader">
+        <div class="loader-ring">
+            <img draggable="false" src="./src/assets/images/codingGIF.gif" alt="Loading portfolio">
+        </div>
+        <span class="loader-label">booting 0xA13H4Y.ai ...</span>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <a href="#home" class="logo" aria-label="0xA13H4Y Home">
+            <span class="logo-icon">
+                <img draggable="false" src="./src/assets/images/Sung-Jinwoo-In-Purple-Style.avif" alt="0xA13H4Y logo">
+            </span>
+            <span class="logo-text">0xA13H4Y</span>
+        </a>
+
+        <nav class="navbar" aria-label="Primary Navigation">
+            <ul>
+                <li><a class="active" href="#home">Home</a></li>
+                <li><a href="#about">Overview</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Stack</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <button type="button" class="cmd-trigger" id="cmd-trigger" aria-label="Open command palette"
+                title="Quick navigation (Ctrl+K)">
+                <i class="fas fa-terminal"></i>
+                <span class="cmd-text">Command</span>
+                <kbd>Ctrl K</kbd>
+            </button>
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme"
+                title="Switch Light / Dark theme">
+                <i class="fas fa-sun"></i>
+            </button>
+            <button type="button" id="menu" class="fas fa-bars" aria-label="Toggle navigation menu"
+                aria-expanded="false"></button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="home" id="home">
+        <div id="particles-js" aria-hidden="true"></div>
+        <div class="ambient-orb orb-1" aria-hidden="true"></div>
+        <div class="ambient-orb orb-2" aria-hidden="true"></div>
+
+        <div class="home-inner">
+            <div class="content">
+                <div class="hero-badge">
+                    <span class="status-dot"></span>
+                    <span>Research Associate (AI &amp; Robotics) &bull; BEL CRL, Ministry of Defence</span>
+                    <svg class="india-flag" viewBox="0 0 24 16" width="20" height="14" aria-label="India" role="img">
+                        <rect width="24" height="5.33" y="0" fill="#FF9933" />
+                        <rect width="24" height="5.34" y="5.33" fill="#FFFFFF" />
+                        <rect width="24" height="5.33" y="10.67" fill="#138808" />
+                        <circle cx="12" cy="8" r="2" fill="none" stroke="#000080" stroke-width="0.6" />
+                        <circle cx="12" cy="8" r="0.45" fill="#000080" />
+                    </svg>
+                </div>
+
+                <h1>
+                    Abhay Nautiyal<br>
+                    <span class="gradient-text">AI &amp; Robotics</span> <span class="hero-handle-tag">it</span>
+                </h1>
+
+                <div class="hero-terminal">
+                    <span class="terminal-prompt">$ focus &rarr;</span>
+                    <span class="typing-text"></span>
+                </div>
+
+                <p class="hero-desc">
+                    Building production <strong>Generative AI</strong>, <strong>LLM &amp; RAG</strong> pipelines, and
+                    autonomous <strong>Robotics</strong> systems (<strong>ROS2</strong>, <strong>Nav2</strong>,
+                    <strong>SLAM</strong>, <strong>IMU</strong>, <strong>GPS</strong> &amp; <strong>LiDAR</strong>
+                    sensor fusion) at <strong>BEL Central Research Laboratory (Ministry of Defence)</strong> using
+                    <strong>Python</strong>, <strong>C</strong>, and <strong>C++</strong>.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#about" class="btn btn-primary">
+                        <span>Explore Portfolio</span>
+                        <i class="fas fa-arrow-down"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Hire / Connect</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                    <button type="button" class="btn btn-ghost" id="hero-cmd-btn">
+                        <i class="fas fa-bolt"></i>
+                        <span>Quick Menu</span>
+                        <kbd>⌘K</kbd>
+                    </button>
+                </div>
+
+                <div class="socials">
+                    <ul class="social-icons">
+                        <li>
+                            <a class="linkedin" href="https://www.linkedin.com/in/abhay-nautiyal-722b24228/"
+                                target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="github" href="https://github.com/codetechie-abhay" target="_blank"
+                                rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="twitter" href="https://twitter.com/abhaynautiyal2_" target="_blank"
+                                rel="noopener noreferrer" aria-label="Twitter" title="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="instagram" href="https://www.instagram.com/abhaynautiyal_/" target="_blank"
+                                rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Hero Precision Telemetry Card -->
+            <div class="hero-showcase">
+                <div class="spotlight-card hero-window tilt" data-spotlight>
+                    <div class="window-topbar">
+                        <div class="window-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="window-title">0xA13H4Y@bel-crl:~</span>
+                        <span class="window-live"><i class="fas fa-circle"></i> ACTIVE</span>
+                    </div>
+
+                    <div class="window-avatar">
+                        <img draggable="false" src="./src/assets/images/codingGIF.gif"
+                            alt="0xA13H4Y AI & Robotics avatar">
+                    </div>
+
+                    <div class="telemetry-grid">
+                        <div class="telemetry-item">
+                            <span class="t-key">ROLE</span>
+                            <span class="t-val">AI &amp; Robotics</span>
+                        </div>
+                        <div class="telemetry-item">
+                            <span class="t-key">COMPANY</span>
+                            <span class="t-val">BEL CRL &bull; Ministry of Defence</span>
+                        </div>
+                        <div class="telemetry-item">
+                            <span class="t-key">CORE</span>
+                            <span class="t-val">GenAI &bull; ROS2 &bull; SLAM</span>
+                        </div>
+                        <div class="telemetry-item">
+                            <span class="t-key">LANGS</span>
+                            <span class="t-val">Python &bull; C++ &bull; C</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bento Overview Section (Profile + Interactive Terminal + AI Assistant + Architecture) -->
+    <section class="about" id="about">
+        <div class="section-header">
+            <span class="section-eyebrow">01 // OVERVIEW</span>
+            <h2 class="heading">Engineer <span>Dashboard</span></h2>
+            <p class="section-sub">A snapshot of my background, live interactive CLI, and an AI assistant trained on my
+                profile.</p>
+        </div>
+
+        <div class="bento-grid" data-spotlight-group>
+            <!-- Bento 1 (Span 2): Profile & Recruiter Summary -->
+            <div class="bento-card span-2 spotlight-card" data-spotlight>
+                <div class="profile-bento">
+                    <div class="profile-photo-col">
+                        <div class="about-photo-wrap">
+                            <img draggable="false" src="./src/assets/images/codingabhay.png"
+                                alt="Abhay Nautiyal portrait">
+                            <div class="photo-badge">
+                                <i class="fas fa-location-dot"></i> India
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile-info-col">
+                        <div class="about-title-row">
+                            <span class="about-kicker">AI &amp; ROBOTICS ENGINEER &bull; OPEN TO IMPACTFUL ROLES</span>
+                            <h3>Abhay Nautiyal <span class="handle-inline">(0xA13H4Y)</span></h3>
+                        </div>
+
+                        <p class="about-bio">
+                            Computer Science &amp; Engineering graduate (<strong>B.Tech</strong>) and
+                            <strong>M.Tech (CSE)</strong> scholar at <strong>GBPIET</strong>, working as a
+                            <strong>Research Associate (Software Developer)</strong> in <strong>AI &amp;
+                                Robotics</strong> at <strong>BEL Central Research Laboratory (Ministry of
+                                Defence)</strong> since August 2026. I architect Generative AI workflows, LLM &amp; RAG
+                            systems, autonomous navigation stacks (<strong>ROS2</strong>, <strong>Nav2</strong>,
+                            <strong>SLAM</strong>), and multi-sensor pipelines (<strong>IMU</strong>,
+                            <strong>GPS</strong>,
+                            <strong>LiDAR</strong>) in <strong>Python</strong>, <strong>C</strong>, and
+                            <strong>C++</strong>.
+                        </p>
+
+                        <div class="profile-details">
+                            <div class="detail-row">
+                                <span class="detail-label"><i class="fas fa-briefcase"></i> Current Role</span>
+                                <span class="detail-value info-with-flag">
+                                    Research Associate &mdash; BEL CRL (Ministry of Defence)
+                                    <svg class="india-flag" viewBox="0 0 24 16" width="18" height="12"
+                                        aria-label="India" role="img">
+                                        <rect width="24" height="5.33" y="0" fill="#FF9933" />
+                                        <rect width="24" height="5.34" y="5.33" fill="#FFFFFF" />
+                                        <rect width="24" height="5.33" y="10.67" fill="#138808" />
+                                        <circle cx="12" cy="8" r="2" fill="none" stroke="#000080" stroke-width="0.6" />
+                                        <circle cx="12" cy="8" r="0.45" fill="#000080" />
+                                    </svg>
+                                </span>
+                            </div>
+
+                            <div class="detail-row">
+                                <span class="detail-label"><i class="fas fa-graduation-cap"></i> Education</span>
+                                <span class="detail-value">M.Tech CSE (8.4 CGPA) &bull; B.Tech CS, GBPIET</span>
+                            </div>
+
+                            <div class="detail-row">
+                                <span class="detail-label"><i class="fas fa-envelope"></i> Email</span>
+                                <span class="detail-value detail-email">
+                                    <a href="mailto:abhaynautiyal002@gmail.com">abhaynautiyal002@gmail.com</a>
+                                    <button type="button" class="copy-inline-btn" id="copy-email"
+                                        title="Copy email address" aria-label="Copy email address">
+                                        <i class="far fa-copy"></i>
+                                    </button>
+                                </span>
+                            </div>
+
+                            <div class="detail-row">
+                                <span class="detail-label"><i class="fas fa-compass"></i> Focus</span>
+                                <span class="detail-value">GenAI &bull; ROS2 &bull; SLAM &bull; Robotics</span>
+                            </div>
+                        </div>
+
+                        <div class="about-actions">
+                            <button type="button" id="resume-btn" class="btn btn-primary">
+                                <span>View Resume</span>
+                                <i class="fas fa-file-alt"></i>
+                            </button>
+                            <a href="#contact" class="btn btn-secondary">
+                                <span>Get in Touch</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bento 2: Interactive Mini Terminal -->
+            <div class="bento-card spotlight-card terminal-card" data-spotlight>
+                <div class="bento-head">
+                    <span class="bento-tag"><i class="fas fa-terminal"></i> INTERACTIVE CLI</span>
+                    <span class="bento-hint">Try typing or click</span>
+                </div>
+
+                <div class="mini-terminal-output" id="terminal-output" aria-live="polite">
+                    <div class="term-line"><span class="t-prompt">$</span> whoami</div>
+                    <div class="term-res">Abhay Nautiyal (0xA13H4Y) — AI &amp; Robotics @ BEL CRL (Ministry of Defence)
+                    </div>
+                    <div class="term-line"><span class="t-prompt">$</span> help</div>
+                    <div class="term-res">Commands: <code>bel</code>, <code>stack</code>, <code>edu</code>,
+                        <code>contact</code>, <code>sudo hire</code>, <code>clear</code>
+                    </div>
+                </div>
+
+                <div class="term-quick-cmds">
+                    <button type="button" class="term-chip" data-cmd="bel">bel</button>
+                    <button type="button" class="term-chip" data-cmd="stack">stack</button>
+                    <button type="button" class="term-chip" data-cmd="sudo hire">sudo hire</button>
+                    <button type="button" class="term-chip" data-cmd="clear">clear</button>
+                </div>
+
+                <form class="term-input-row" id="terminal-form">
+                    <span class="t-prompt">$</span>
+                    <input type="text" id="terminal-input" placeholder="type command..." autocomplete="off"
+                        aria-label="Interactive terminal input">
+                </form>
+            </div>
+
+            <!-- Bento 3: Ask 0xA13H4Y AI Widget -->
+            <div class="bento-card spotlight-card ai-widget-card" data-spotlight>
+                <div class="bento-head">
+                    <span class="bento-tag"><i class="fas fa-sparkles"></i> ASK 0xA13H4Y AI</span>
+                    <span class="ai-status-pill">Profile Agent</span>
+                </div>
+
+                <div class="ai-chat-box" id="ai-chat-box">
+                    <div class="ai-msg ai-bot">
+                        Hi! I'm Abhay's portfolio assistant. Ask me about his AI &amp; Robotics work at BEL CRL
+                        (Ministry of Defence), ROS2/Nav2/SLAM stack, or GenAI/LLM engineering.
+                    </div>
+                </div>
+
+                <div class="ai-prompts">
+                    <button type="button" class="ai-prompt-chip" data-q="What does Abhay do at BEL CRL?">BEL CRL
+                        role?</button>
+                    <button type="button" class="ai-prompt-chip" data-q="What is his robotics and ROS2 stack?">ROS2
+                        &amp;
+                        SLAM?</button>
+                    <button type="button" class="ai-prompt-chip" data-q="What is his AI & LLM tech stack?">GenAI
+                        stack?</button>
+                </div>
+
+                <form class="ai-input-row" id="ai-form">
+                    <input type="text" id="ai-input" placeholder="Ask about ROS2, SLAM, GenAI, BEL CRL..."
+                        autocomplete="off" aria-label="Ask AI assistant">
+                    <button type="submit" aria-label="Send question"><i class="fas fa-arrow-up"></i></button>
+                </form>
+            </div>
+
+            <!-- Bento 4 (Span 2): Engineering Pillars -->
+            <div class="bento-card span-2 spotlight-card" data-spotlight>
+                <div class="bento-head">
+                    <span class="bento-tag"><i class="fas fa-layer-group"></i> CORE ENGINEERING PILLARS</span>
+                    <span class="bento-hint">What I build</span>
+                </div>
+
+                <div class="pillars-grid">
+                    <div class="pillar-item">
+                        <div class="pillar-icon p-purple"><i class="fas fa-wand-magic-sparkles"></i></div>
+                        <h4>Generative AI &amp; LLMs</h4>
+                        <p>Designing prompt pipelines, fine-tuning workflows, and structured LLM orchestration for
+                            reliable outputs.</p>
+                    </div>
+                    <div class="pillar-item">
+                        <div class="pillar-icon p-cyan"><i class="fas fa-diagram-project"></i></div>
+                        <h4>RAG &amp; Agentic Systems</h4>
+                        <p>Vector retrieval, semantic indexing, tool-calling agents, and grounded enterprise/research
+                            workflows.</p>
+                    </div>
+                    <div class="pillar-item">
+                        <div class="pillar-icon p-emerald"><i class="fas fa-robot"></i></div>
+                        <h4>AI &amp; Robotics R&amp;D</h4>
+                        <p>Autonomous navigation and perception with ROS2, Nav2, SLAM, and IMU/GPS/LiDAR sensor fusion
+                            at
+                            BEL Central Research Lab.</p>
+                    </div>
+                    <div class="pillar-item">
+                        <div class="pillar-icon p-amber"><i class="fas fa-microchip"></i></div>
+                        <h4>Systems in Python, C &amp; C++</h4>
+                        <p>Combining rapid Python AI prototyping with memory-efficient C and C++ execution on Linux.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="section-header">
+            <span class="section-eyebrow">02 // EXPERIENCE</span>
+            <h2 class="heading">Work <span>Experience</span></h2>
+        </div>
+
+        <div class="exp-timeline" data-spotlight-group>
+            <article class="exp-card spotlight-card" data-spotlight>
+                <div class="exp-marker" aria-hidden="true">
+                    <i class="fas fa-robot"></i>
+                </div>
+
+                <div class="exp-body">
+                    <div class="exp-header">
+                        <div class="exp-org">
+                            <span class="exp-org-badge">
+                                <svg class="india-flag" viewBox="0 0 24 16" width="22" height="15"
+                                    aria-label="Indian Flag" role="img">
+                                    <rect width="24" height="5.33" y="0" fill="#FF9933" />
+                                    <rect width="24" height="5.34" y="5.33" fill="#FFFFFF" />
+                                    <rect width="24" height="5.33" y="10.67" fill="#138808" />
+                                    <circle cx="12" cy="8" r="2" fill="none" stroke="#000080" stroke-width="0.6" />
+                                    <circle cx="12" cy="8" r="0.45" fill="#000080" />
+                                </svg>
+                                <span>BEL &bull; Central Research Laboratory (CRL) &bull; Ministry of Defence</span>
+                            </span>
+                            <h3>Research Associate <span class="exp-role-sub">(Software Developer &mdash; AI &amp;
+                                    Robotics)</span></h3>
+                        </div>
+
+                        <div class="exp-meta">
+                            <span class="exp-date">
+                                <span class="status-dot"></span>
+                                Aug 2026 &ndash; Present
+                            </span>
+                            <span class="exp-domain">
+                                <i class="fas fa-microchip"></i> Defence R&amp;D &bull; AI &amp; Robotics
+                            </span>
+                        </div>
+                    </div>
+
+                    <ul class="exp-bullets">
+                        <li>Developing AI-driven software modules and autonomous robotics stacks at Bharat
+                            Electronics Limited's Central Research Laboratory under the Ministry of Defence, Govt. of
+                            India.</li>
+                        <li>Building autonomous navigation, localization, and perception pipelines with
+                            <strong>ROS2</strong>,
+                            <strong>Nav2</strong>, and <strong>SLAM</strong>, integrating real-time
+                            <strong>IMU</strong>,
+                            <strong>GPS</strong>, and <strong>LiDAR</strong> sensor data.
+                        </li>
+                        <li>Engineering Generative AI, LLM, and RAG-enabled prototypes alongside high-reliability C,
+                            C++, and Python components on Linux environments.</li>
+                    </ul>
+
+                    <div class="exp-tags">
+                        <span class="exp-tag"><i class="fas fa-robot"></i> ROS2 &bull; Nav2 &bull; SLAM</span>
+                        <span class="exp-tag"><i class="fas fa-satellite-dish"></i> IMU &bull; GPS &bull; LiDAR</span>
+                        <span class="exp-tag"><i class="fas fa-wand-magic-sparkles"></i> Generative AI &amp; LLMs</span>
+                        <span class="exp-tag"><i class="fab fa-python"></i> Python &bull; C++ &bull; C</span>
+                        <span class="exp-tag"><i class="fas fa-shield-halved"></i> Ministry of Defence</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- EY GDS AICTE -->
+            <article class="exp-card spotlight-card" data-spotlight>
+                <div class="exp-marker" aria-hidden="true">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+
+                <div class="exp-body">
+                    <div class="exp-header">
+                        <div class="exp-org">
+                            <span class="exp-org-badge intern-badge">
+                                <i class="fas fa-building"></i>
+                                <span>EY GDS AICTE &bull; Remote, India</span>
+                            </span>
+                            <h3>SDE Intern <span class="exp-role-sub">(React &amp; Node.js)</span></h3>
+                        </div>
+
+                        <div class="exp-meta">
+                            <span class="exp-date past-date">
+                                <i class="far fa-calendar-check"></i>
+                                March 2024 &ndash; April 2024
+                            </span>
+                            <span class="exp-domain">
+                                <i class="fas fa-code"></i> Full Stack Development
+                            </span>
+                        </div>
+                    </div>
+
+                    <ul class="exp-bullets">
+                        <li>Completed a 6-week internship in Full Stack Development using React &amp; Node.js.</li>
+                        <li>Developed a job portal with features like job posting, resume submission, and real-time
+                            communication.</li>
+                    </ul>
+
+                    <div class="exp-tags">
+                        <span class="exp-tag"><i class="fab fa-react"></i> React &bull; Node.js</span>
+                        <span class="exp-tag"><i class="fas fa-briefcase"></i> Job Portal</span>
+                        <a class="exp-tag exp-tag-link"
+                            href="https://www.linkedin.com/posts/abhay-nautiyal-722b24228_internshipcomplete-fullstackdeveloper-nextgenemployability-activity-7190574520238239745-MIOl?utm_source=share&utm_medium=member_desktop"
+                            target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-linkedin-in"></i> View on LinkedIn <i
+                                class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Ensino -->
+            <article class="exp-card spotlight-card" data-spotlight>
+                <div class="exp-marker" aria-hidden="true">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+
+                <div class="exp-body">
+                    <div class="exp-header">
+                        <div class="exp-org">
+                            <span class="exp-org-badge intern-badge">
+                                <i class="fas fa-mountain-sun"></i>
+                                <span>Ensino &bull; Remote, Uttarakhand</span>
+                            </span>
+                            <h3>ML Intern <span class="exp-role-sub">(Machine Learning with Python)</span></h3>
+                        </div>
+
+                        <div class="exp-meta">
+                            <span class="exp-date past-date">
+                                <i class="far fa-calendar-check"></i>
+                                June 2023 &ndash; July 2023
+                            </span>
+                            <span class="exp-domain">
+                                <i class="fas fa-brain"></i> Machine Learning
+                            </span>
+                        </div>
+                    </div>
+
+                    <ul class="exp-bullets">
+                        <li>Completed a 4-week training in Machine Learning with Python.</li>
+                        <li>Gained hands-on experience in ML concepts and Python applications.</li>
+                    </ul>
+
+                    <div class="exp-tags">
+                        <span class="exp-tag"><i class="fab fa-python"></i> Python &bull; ML</span>
+                        <span class="exp-tag"><i class="fas fa-certificate"></i> ENSINO Certificate</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Internshala -->
+            <article class="exp-card spotlight-card" data-spotlight>
+                <div class="exp-marker" aria-hidden="true">
+                    <i class="fas fa-fire"></i>
+                </div>
+
+                <div class="exp-body">
+                    <div class="exp-header">
+                        <div class="exp-org">
+                            <span class="exp-org-badge intern-badge">
+                                <i class="fas fa-globe"></i>
+                                <span>Internshala &bull; Remote</span>
+                            </span>
+                            <h3>ML Intern <span class="exp-role-sub">(Machine Learning &amp; Data Analysis)</span></h3>
+                        </div>
+
+                        <div class="exp-meta">
+                            <span class="exp-date past-date">
+                                <i class="far fa-calendar-check"></i>
+                                April 2023 &ndash; May 2023
+                            </span>
+                            <span class="exp-domain">
+                                <i class="fas fa-chart-line"></i> ML &amp; Data Analysis
+                            </span>
+                        </div>
+                    </div>
+
+                    <ul class="exp-bullets">
+                        <li>Completed a remote internship in Machine Learning.</li>
+                        <li>Gained practical skills in ML algorithms and data analysis.</li>
+                    </ul>
+
+                    <div class="exp-tags">
+                        <span class="exp-tag"><i class="fas fa-robot"></i> ML Algorithms</span>
+                        <span class="exp-tag"><i class="fas fa-chart-column"></i> Data Analysis</span>
+                        <a class="exp-tag exp-tag-link"
+                            href="https://trainings.internshala.com/view_certificate/586F356A-C0A4-48D4-F021-92D17E796178/E378472B-7380-917D-5AC9-55203BA0ADA3/"
+                            target="_blank" rel="noopener noreferrer">
+                            <i class="fas fa-certificate"></i> View Certificate on Internshala <i
+                                class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Tech Stack Matrix Section (Replacing dated progress bars) -->
+    <section class="skills" id="skills">
+        <div class="section-header">
+            <span class="section-eyebrow">03 // TECH STACK</span>
+            <h2 class="heading">Tools &amp; <span>Capabilities</span></h2>
+            <p class="section-sub">Core technologies I use to build autonomous robotics systems, AI/LLM pipelines, and
+                low-latency software.</p>
+        </div>
+
+        <div class="skill-filters" role="tablist" aria-label="Filter tech stack by category">
+            <button type="button" class="filter-btn active" data-filter="all">All Stack</button>
+            <button type="button" class="filter-btn" data-filter="robotics">Robotics &amp; Autonomy</button>
+            <button type="button" class="filter-btn" data-filter="ai">AI &amp; GenAI</button>
+            <button type="button" class="filter-btn" data-filter="languages">Languages</button>
+            <button type="button" class="filter-btn" data-filter="tools">Frameworks &amp; Systems</button>
+        </div>
+
+        <div class="stack-grid" data-spotlight-group>
+            <div class="stack-card spotlight-card" data-category="robotics tools" data-spotlight>
+                <div class="stack-icon icon-ros"><i class="fas fa-robot"></i></div>
+                <div class="stack-meta">
+                    <h4>ROS2 &amp; Nav2</h4>
+                    <p>Autonomous navigation, planners, TF2 &amp; control</p>
+                </div>
+                <span class="stack-badge">Robotics</span>
+            </div>
+
+            <div class="stack-card spotlight-card" data-category="robotics ai" data-spotlight>
+                <div class="stack-icon icon-slam"><i class="fas fa-map-location-dot"></i></div>
+                <div class="stack-meta">
+                    <h4>SLAM &amp; Localization</h4>
+                    <p>2D/3D mapping, state estimation &amp; odometry</p>
+                </div>
+                <span class="stack-badge">Autonomy</span>
+            </div>
+
+            <div class="stack-card spotlight-card" data-category="robotics tools" data-spotlight>
+                <div class="stack-icon icon-sensors"><i class="fas fa-satellite-dish"></i></div>
+                <div class="stack-meta">
+                    <h4>IMU, GPS &amp; LiDAR Data</h4>
+                    <p>Multi-sensor fusion, point clouds &amp; telemetry</p>
+                </div>
+                <span class="stack-badge">Sensors</span>
+            </div>
+            <div class="stack-card spotlight-card" data-category="ai" data-spotlight>
+                <div class="stack-icon icon-genai"><i class="fas fa-wand-magic-sparkles"></i></div>
+                <div class="stack-meta">
+                    <h4>Generative AI &amp; LLMs</h4>
+                    <p>Foundation models, inference &amp; evaluation</p>
+                </div>
+                <span class="stack-badge">Primary</span>
+            </div>
+
+            <div class="stack-card spotlight-card" data-category="ai" data-spotlight>
+                <div class="stack-icon icon-rag"><i class="fas fa-diagram-project"></i></div>
+                <div class="stack-meta">
+                    <h4>RAG &amp; Agentic AI</h4>
+                    <p>Retrieval pipelines, tool calling, multi-agent flows</p>
+                </div>
+                <span class="stack-badge">Primary</span>
+            </div>
+
+            <div class="stack-card spotlight-card" data-category="ai" data-spotlight>
+                <div class="stack-icon icon-ml"><i class="fas fa-brain"></i></div>
+                <div class="stack-meta">
+                    <h4>Machine &amp; Deep Learning</h4>
+                    <p>Neural architectures, training &amp; optimization</p>
+                </div>
+                <span class="stack-badge">Core</span>
+            </div>
+
+            <div class="stack-card spotlight-card" data-category="ai" data-spotlight>
+                <div class="stack-icon icon-prompt"><i class="fas fa-sliders"></i></div>
+                <div class="stack-meta">
+                    <h4>Prompt Engg &amp; Fine-Tuning</h4>
+                    <p>LoRA/PEFT, structured outputs, guardrails</p>
+                </div>
+                <span class="stack-badge">Core</span>
+            </div>
+
+            <div class="stack-card spotlight-card" data-category="languages" data-spotlight>
+                <div class="stack-icon icon-python"><i class="fab fa-python"></i></div>
+                <div class="stack-meta">
+                    <h4>Python</h4>
+                    <p>AI engineering, automation &amp; backend APIs</p>
+                </div>
+                <span class="stack-badge">Primary</span>
+            </div>
+
+            <div class="stack-card spotlight-card" data-category="languages" data-spotlight>
+                <div class="stack-icon icon-cpp"><i class="fas fa-code"></i></div>
+                <div class="stack-meta">
+                    <h4>C++</h4>
+                    <p>Algorithms, robotics &amp; low-latency compute</p>
+                </div>
+                <span class="stack-badge">Primary</span>
+            </div>
+
+            <div class="stack-card spotlight-card" data-category="languages" data-spotlight>
+                <div class="stack-icon icon-c"><i class="fas fa-microchip"></i></div>
+                <div class="stack-meta">
+                    <h4>C</h4>
+                    <p>Systems programming &amp; memory-level control</p>
+                </div>
+                <span class="stack-badge">Core</span>
+            </div>
+
+            <div class="stack-card spotlight-card" data-category="tools ai" data-spotlight>
+                <div class="stack-icon icon-pytorch"><i class="fas fa-fire"></i></div>
+                <div class="stack-meta">
+                    <h4>PyTorch &amp; Transformers</h4>
+                    <p>Model workflows, Hugging Face ecosystem</p>
+                </div>
+                <span class="stack-badge">Framework</span>
+            </div>
+
+            <div class="stack-card spotlight-card" data-category="tools ai" data-spotlight>
+                <div class="stack-icon icon-langchain"><i class="fas fa-link"></i></div>
+                <div class="stack-meta">
+                    <h4>LangChain &amp; Vector DBs</h4>
+                    <p>Embeddings, FAISS / Chroma / Qdrant retrieval</p>
+                </div>
+                <span class="stack-badge">Framework</span>
+            </div>
+
+            <div class="stack-card spotlight-card" data-category="tools" data-spotlight>
+                <div class="stack-icon icon-linux"><i class="fab fa-linux"></i></div>
+                <div class="stack-meta">
+                    <h4>Linux &amp; Git / GitHub</h4>
+                    <p>CLI workflows, shell scripting &amp; version control</p>
+                </div>
+                <span class="stack-badge">Systems</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Made Section -->
+    <section class="projects" id="projects">
+        <div class="section-header">
+            <span class="section-eyebrow">04 // FEATURED WORK</span>
+            <h2 class="heading">AI, ML &amp; Robotics <span>Projects</span></h2>
+            <p class="section-sub">M.Tech-level research and engineering builds across Medical RAG, Deep Learning,
+                LLMs, and Autonomous Robotics.</p>
+        </div>
+
+        <div class="projects-grid" data-spotlight-group>
+            <article class="project-card spotlight-card" data-spotlight>
+                <div class="project-top">
+                    <div class="project-icon p-cyan"><i class="fas fa-notes-medical"></i></div>
+                    <span class="project-pill">M.Tech &bull; Medical RAG</span>
+                </div>
+                <h3>Medical RAG Clinical QA Model</h3>
+                <p>Retrieval-Augmented Generation pipeline over medical literature and clinical guidelines with hybrid
+                    dense/BM25 retrieval, reranking, and citation-grounded LLM answers to minimize hallucinations.</p>
+                <div class="project-tech">
+                    <span>RAG</span>
+                    <span>LangChain</span>
+                    <span>FAISS / Qdrant</span>
+                    <span>LLMs</span>
+                </div>
+            </article>
+
+            <article class="project-card spotlight-card" data-spotlight>
+                <div class="project-top">
+                    <div class="project-icon p-emerald"><i class="fas fa-robot"></i></div>
+                    <span class="project-pill">Robotics &bull; ROS2 Nav2</span>
+                </div>
+                <h3>ROS2 Autonomous Navigation (Nav2)</h3>
+                <p>Full autonomous navigation stack in ROS2 and Nav2 with behavior-tree mission control, global/local
+                    costmap tuning, dynamic obstacle avoidance, and waypoint path planning in Gazebo &amp; hardware.</p>
+                <div class="project-tech">
+                    <span>ROS2</span>
+                    <span>Nav2</span>
+                    <span>Behavior Trees</span>
+                    <span>C++ / Python</span>
+                </div>
+            </article>
+
+            <article class="project-card spotlight-card" data-spotlight>
+                <div class="project-top">
+                    <div class="project-icon p-cyan"><i class="fas fa-map-location-dot"></i></div>
+                    <span class="project-pill">Robotics &bull; SLAM</span>
+                </div>
+                <h3>Real-Time 2D/3D SLAM &amp; Mapping</h3>
+                <p>Simultaneous Localization and Mapping pipeline using LiDAR scan matching, TF2 transform trees, and
+                    loop-closure optimization for accurate occupancy grid and 3D point-cloud map generation.</p>
+                <div class="project-tech">
+                    <span>SLAM</span>
+                    <span>LiDAR</span>
+                    <span>ROS2</span>
+                    <span>TF2</span>
+                </div>
+            </article>
+
+            <article class="project-card spotlight-card" data-spotlight>
+                <div class="project-top">
+                    <div class="project-icon p-amber"><i class="fas fa-satellite-dish"></i></div>
+                    <span class="project-pill">Robotics &bull; Sensor Fusion</span>
+                </div>
+                <h3>EKF Multi-Sensor Fusion (IMU, GPS &amp; LiDAR)</h3>
+                <p>State-estimation pipeline fusing high-frequency IMU orientation, GPS coordinates, wheel odometry, and
+                    LiDAR scan odometry via Extended Kalman Filtering for drift-free outdoor/indoor localization.</p>
+                <div class="project-tech">
+                    <span>IMU</span>
+                    <span>GPS</span>
+                    <span>LiDAR</span>
+                    <span>EKF / C++</span>
+                </div>
+            </article>
+        </div>
+
+        <div class="projects-more">
+            <a href="https://github.com/codetechie-abhay?tab=repositories" target="_blank" rel="noopener noreferrer"
+                class="btn btn-secondary">
+                <span>Explore GitHub Repositories</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education" id="education">
+        <div class="section-header">
+            <span class="section-eyebrow">05 // MY EDUCATION</span>
+            <h2 class="heading">My <span>Education</span></h2>
+            <p class="section-sub">Education is not the learning of facts, but the training of the mind to think.</p>
+        </div>
+
+        <div class="box-container" data-spotlight-group>
+            <a class="box spotlight-card" data-spotlight href="http://www.gbpec.ac.in/index.php" target="_blank"
+                rel="noopener noreferrer">
+                <div class="image">
+                    <img draggable="false" src="./src/assets/images/educat/GBPIET.PNG" alt="GBPIET Campus">
+                </div>
+                <div class="content">
+                    <div class="edu-top">
+                        <span class="edu-badge completed-status"><i class="fas fa-check-circle"></i> 2024&ndash;2026
+                            &bull; Completed</span>
+                        <span class="edu-link-hint"><i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                    <h3>Master of Technology (M.Tech) in Computer Science Engineering</h3>
+                    <p>Govind Ballabh Pant Institute of Engineering &amp; Technology (GBPIET)</p>
+                    <div class="edu-metrics">
+                        <span class="edu-metric"><i class="fas fa-microchip"></i> Specialization: Computer Science
+                            Engineering (CSE)</span>
+                        <span class="edu-metric"><i class="fas fa-award"></i> CGPA: 8.4</span>
+                    </div>
+                </div>
+            </a>
+
+            <a class="box spotlight-card" data-spotlight href="http://www.gbpec.ac.in/index.php" target="_blank"
+                rel="noopener noreferrer">
+                <div class="image">
+                    <img draggable="false" src="./src/assets/images/educat/GBPIET.PNG" alt="GBPIET Campus">
+                </div>
+                <div class="content">
+                    <div class="edu-top">
+                        <span class="edu-badge completed-status"><i class="fas fa-check-circle"></i> 2020&ndash;2024
+                            &bull; Completed</span>
+                        <span class="edu-link-hint"><i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                    <h3>Bachelor of Engineering (B.Tech) in Computer Science</h3>
+                    <p>Govind Ballabh Pant Institute of Engineering &amp; Technology (GBPIET)</p>
+                    <div class="edu-metrics">
+                        <span class="edu-metric"><i class="fas fa-award"></i> Marks: 4257/5401</span>
+                        <span class="edu-metric"><i class="fas fa-percent"></i> Percentage: 78.82%</span>
+                    </div>
+                </div>
+            </a>
+
+            <a class="box spotlight-card" data-spotlight
+                href="https://www.icbse.com/schools/public-inter-college-liyakhal-oqqr4" target="_blank"
+                rel="noopener noreferrer">
+                <div class="image">
+                    <img draggable="false" src="./src/assets/images/educat/UBSE.png" alt="UBSE Logo">
+                </div>
+                <div class="content">
+                    <div class="edu-top">
+                        <span class="edu-badge completed-status"><i class="fas fa-check-circle"></i> 2019&ndash;2020
+                            &bull; Completed</span>
+                        <span class="edu-link-hint"><i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                    <h3>Intermediate (12th)</h3>
+                    <p>Uttarakhand Board of School Education (UBSE)</p>
+                    <div class="edu-metrics">
+                        <span class="edu-metric"><i class="fas fa-flask"></i> Subjects: Science</span>
+                        <span class="edu-metric"><i class="fas fa-award"></i> Marks: 402/500</span>
+                        <span class="edu-metric"><i class="fas fa-percent"></i> Percentage: 80.40%</span>
+                    </div>
+                </div>
+            </a>
+
+            <a class="box spotlight-card" data-spotlight
+                href="https://www.icbse.com/schools/public-inter-college-liyakhal-oqqr4" target="_blank"
+                rel="noopener noreferrer">
+                <div class="image">
+                    <img draggable="false" src="./src/assets/images/educat/UBSE.png" alt="UBSE Logo">
+                </div>
+                <div class="content">
+                    <div class="edu-top">
+                        <span class="edu-badge completed-status"><i class="fas fa-check-circle"></i> 2017&ndash;2018
+                            &bull; Completed</span>
+                        <span class="edu-link-hint"><i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                    <h3>High School (10th)</h3>
+                    <p>Uttarakhand Board of School Education (UBSE)</p>
+                    <div class="edu-metrics">
+                        <span class="edu-metric"><i class="fas fa-award"></i> Marks: 435/500</span>
+                        <span class="edu-metric"><i class="fas fa-percent"></i> Percentage: 87.00%</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <span class="section-eyebrow">06 // LET'S CONNECT</span>
+            <h2 class="heading">Get in <span>Touch</span></h2>
+            <p class="section-sub">Open to AI &amp; Robotics Engineer roles, autonomous systems / LLM collaborations,
+                and
+                interesting technical problems.</p>
+        </div>
+
+        <div class="container spotlight-card" data-spotlight>
+            <div class="content">
+                <div class="contact-left">
+                    <div class="contact-intro">
+                        <span class="contact-status">
+                            <span class="status-dot"></span>
+                            Available for Collaborations
+                        </span>
+                        <h3>Let&rsquo;s build intelligent systems together.</h3>
+                        <p>
+                            Whether it&rsquo;s autonomous robotics (ROS2, Nav2, SLAM, sensor fusion), Generative AI
+                            &amp;
+                            LLM pipelines, or full-stack engineering &mdash; drop a message anytime.
+                        </p>
+                    </div>
+                    <div class="contact-quick-info">
+                        <p><i class="fas fa-envelope"></i> abhaynautiyal002@gmail.com</p>
+                        <p><i class="fas fa-location-dot"></i> Pauri-Garhwal, Uttarakhand, India</p>
+                    </div>
+                    <div class="contact-social-links">
+                        <a href="https://www.linkedin.com/in/abhay-nautiyal-722b24228/" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                            <i class="fab fa-linkedin-in"></i><span>LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/codetechie-abhay" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary btn-sm">
+                            <i class="fab fa-github"></i><span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+
+                <form action="https://formsubmit.co/abhaynautiyal002@gmail.com" method="POST" id="contact-form">
+                    <div class="form-group">
+                        <div class="field">
+                            <input type="text" name="name" placeholder="Your Name" required autocomplete="name">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="field">
+                            <input type="email" name="email" placeholder="Your Email" required autocomplete="email">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="field">
+                            <input type="tel" name="phone" placeholder="Phone (Optional)" autocomplete="tel">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="message">
+                            <textarea placeholder="Write your message..." name="message" required></textarea>
+                            <i class="fas fa-comment-dots"></i>
+                        </div>
+                    </div>
+
+                    <div class="button-area">
+                        <button type="submit" class="btn btn-primary">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+
+                    <input type="hidden" name="_subject" value="Portfolio: Received message">
+                    <input type="hidden" name="_captcha" value="false">
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>
+                    <img class="footer-logo-img" draggable="false"
+                        src="./src/assets/images/Sung-Jinwoo-In-Purple-Style.avif" alt="0xA13H4Y logo">
+                    <span>0xA13H4Y</span>
+                </h3>
+                <p>
+                    AI &amp; Robotics Engineer &amp; Research Associate (BEL CRL, Ministry of Defence) building
+                    Generative AI,
+                    LLMs, ROS2/Nav2/SLAM autonomy, and Python/C/C++ systems.<br><br>
+                    Press <kbd>Ctrl+K</kbd> anytime to open the command palette.
+                </p>
+            </div>
+
+            <div class="box">
+                <h3>Navigation</h3>
+                <a href="#home"><i class="fas fa-chevron-right"></i> Home</a>
+                <a href="#about"><i class="fas fa-chevron-right"></i> Overview</a>
+                <a href="#experience"><i class="fas fa-chevron-right"></i> Experience</a>
+                <a href="#skills"><i class="fas fa-chevron-right"></i> Tech Stack</a>
+                <a href="#projects"><i class="fas fa-chevron-right"></i> Projects</a>
+                <a href="#education"><i class="fas fa-chevron-right"></i> Education</a>
+                <a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a>
+            </div>
+
+            <div class="box">
+                <h3>Connect</h3>
+                <p><i class="fas fa-envelope"></i> abhaynautiyal002@gmail.com</p>
+                <p><i class="fas fa-map-marked-alt"></i> Pokhra, Pauri Garhwal, Uttarakhand, India - 246169</p>
+                <div class="share">
+                    <a href="https://www.linkedin.com/in/abhay-nautiyal-722b24228/" target="_blank"
+                        rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/codetechie-abhay" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:abhaynautiyal002@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://twitter.com/abhaynautiyal2_" target="_blank" rel="noopener noreferrer"
+                        aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/abhaynautiyal_/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="credit">
+            Engineered with <i class="fa fa-heart pulse"></i> by <a
+                href="https://www.linkedin.com/in/abhay-nautiyal-722b24228/" target="_blank"
+                rel="noopener noreferrer">0xA13H4Y</a>
+        </div>
+    </footer>
+
+    <!-- Scroll Top Button -->
+    <a href="#home" class="fas fa-angle-up" id="scroll-top" aria-label="Scroll to top"></a>
+
+    <!-- Command Palette (Ctrl+K / Cmd+K) -->
+    <div class="cmd-backdrop" id="cmd-palette" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+        <div class="cmd-dialog">
+            <div class="cmd-search-row">
+                <i class="fas fa-search"></i>
+                <input type="text" id="cmd-search" placeholder="Type a command or jump to section..."
+                    autocomplete="off">
+                <kbd>ESC</kbd>
+            </div>
+            <div class="cmd-list" id="cmd-list">
+                <button type="button" class="cmd-item active" data-action="nav" data-target="#home">
+                    <i class="fas fa-house"></i><span>Go to Home</span><kbd>Section</kbd>
+                </button>
+                <button type="button" class="cmd-item" data-action="nav" data-target="#about">
+                    <i class="fas fa-grid-2"></i><span>Go to Engineer Dashboard</span><kbd>Section</kbd>
+                </button>
+                <button type="button" class="cmd-item" data-action="nav" data-target="#experience">
+                    <i class="fas fa-briefcase"></i><span>Go to Work Experience (BEL CRL)</span><kbd>Section</kbd>
+                </button>
+                <button type="button" class="cmd-item" data-action="nav" data-target="#skills">
+                    <i class="fas fa-layer-group"></i><span>Go to AI, Robotics &amp; Tech Stack</span><kbd>Section</kbd>
+                </button>
+                <button type="button" class="cmd-item" data-action="nav" data-target="#projects">
+                    <i class="fas fa-code-branch"></i><span>Go to Projects Made</span><kbd>Section</kbd>
+                </button>
+                <button type="button" class="cmd-item" data-action="nav" data-target="#education">
+                    <i class="fas fa-graduation-cap"></i><span>Go to Education</span><kbd>Section</kbd>
+                </button>
+                <button type="button" class="cmd-item" data-action="nav" data-target="#contact">
+                    <i class="fas fa-paper-plane"></i><span>Go to Contact / Hire</span><kbd>Section</kbd>
+                </button>
+                <button type="button" class="cmd-item" data-action="copy-email">
+                    <i class="far fa-copy"></i><span>Copy Email (abhaynautiyal002@gmail.com)</span><kbd>Action</kbd>
+                </button>
+                <button type="button" class="cmd-item" data-action="resume">
+                    <i class="fas fa-file-alt"></i><span>View Resume Status</span><kbd>Action</kbd>
+                </button>
+                <button type="button" class="cmd-item" data-action="theme">
+                    <i class="fas fa-circle-half-stroke"></i><span>Toggle Light / Dark Theme</span><kbd>Theme</kbd>
+                </button>
+                <button type="button" class="cmd-item" data-action="summon-jinwoo">
+                    <i class="fas fa-ghost"></i><span>Summon Sung Jinwoo (ARISE)</span><kbd>Easter Egg</kbd>
+                </button>
+                <button type="button" class="cmd-item" data-action="link"
+                    data-target="https://github.com/codetechie-abhay">
+                    <i class="fab fa-github"></i><span>Open GitHub Profile</span><kbd>External</kbd>
+                </button>
+                <button type="button" class="cmd-item" data-action="link"
+                    data-target="https://www.linkedin.com/in/abhay-nautiyal-722b24228/">
+                    <i class="fab fa-linkedin-in"></i><span>Open LinkedIn Profile</span><kbd>External</kbd>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Resume Modal -->
+    <div class="modal-backdrop" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title"
+        hidden>
+        <div class="modal-card">
+            <button type="button" class="modal-close" id="resume-modal-close" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-icon"><i class="fas fa-file-code"></i></div>
+            <h3 id="resume-modal-title">Resume In Progress</h3>
+            <p>
+                My updated AI &amp; Robotics Engineer resume (including my BEL CRL Ministry of Defence work) is being
+                finalized for download. Meanwhile, connect on LinkedIn or check my GitHub!
+            </p>
+            <div class="modal-actions">
+                <a href="https://github.com/codetechie-abhay" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-primary">
+                    <i class="fab fa-github"></i><span>GitHub Profile</span>
+                </a>
+                <a href="https://www.linkedin.com/in/abhay-nautiyal-722b24228/" target="_blank"
+                    rel="noopener noreferrer" class="btn btn-secondary">
+                    <i class="fab fa-linkedin-in"></i><span>LinkedIn</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive Sung Jinwoo Companion -->
+    <div class="jinwoo-companion" id="jinwoo-companion" aria-live="polite" hidden>
+        <div class="jinwoo-bubble" id="jinwoo-bubble">
+            <div class="jinwoo-bubble-head">
+                <span class="jinwoo-sys-tag" id="jinwoo-sys-tag">[SYSTEM &bull; LVL 1]</span>
+                <button type="button" class="jinwoo-close-btn" id="jinwoo-close-btn" aria-label="Hide Jinwoo"
+                    title="Send back to shadows">&times;</button>
+            </div>
+            <p id="jinwoo-msg">ARISE! Checking out Abhay&rsquo;s AI &amp; Robotics builds?</p>
+            <div class="jinwoo-actions">
+                <button type="button" class="jinwoo-action-btn" id="jinwoo-action-btn">Quest: Projects</button>
+                <span class="jinwoo-tap-hint">Tap Jinwoo!</span>
+            </div>
+        </div>
+        <button type="button" class="jinwoo-sprite-btn" id="jinwoo-sprite-btn" aria-label="Interact with Sung Jinwoo">
+            <span class="jinwoo-aura" aria-hidden="true"></span>
+            <img draggable="false" src="./src/assets/images/jinwoo-peek.png" alt="Small Sung Jinwoo companion">
+        </button>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
+        integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js"
+        integrity="sha512-1KbKusm/hAtkX5FScVR5G36wodIMnVd/aP04af06iyQTkD17szAMGNmxfNH+tEuFp3Og/P5G32L1qEC47CZbUQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="./src/particles.min.js"></script>
+    <script src="./src/app.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"
+        integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="./src/script.js"></script>
+</body>
+
+</html>
